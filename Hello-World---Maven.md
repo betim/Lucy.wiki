@@ -1,8 +1,8 @@
 ### Hello World Tutorial -- With Maven
-- File -> New Project -> Maven Project
+File -> New Project -> Maven Project
 ![File -> New Project -> Maven Project](https://i.imgur.com/c2GMLZm.png)
 
-- Edit `pom.xml` and add:
+Edit `pom.xml` and add:
 ![](https://i.imgur.com/Ayq9Xvu.png)
 ```
   <dependencies>
@@ -14,7 +14,7 @@
   </dependencies>
 ```
 
-- Create an entry point for the app:
+Create an entry point for the app:
 ![](https://i.imgur.com/CKbP6Ez.png)
 ```java
 package entry;
@@ -36,7 +36,7 @@ public class Main extends Server {
 }
 ```
 
-- Create the handler and view:
+Create the handler and view:
 ![](http://i.imgur.com/XixVD5j.png)
 ```java
 package root.controller;
@@ -55,5 +55,5 @@ public class Index extends HttpController {
 Hello World
 ```
 
-- Run Main.java as Java Application, and:
+Run Main.java as Java Application, and:
 ![Mrekullia](http://i.imgur.com/IhjAN5n.png)
