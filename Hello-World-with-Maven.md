@@ -1,4 +1,4 @@
-### Hello World Tutorial -- With Maven
+### Hello World Tutorial -- with Maven
 File -> New Project -> Maven Project
 ![File -> New Project -> Maven Project](https://i.imgur.com/c2GMLZm.png)
 
