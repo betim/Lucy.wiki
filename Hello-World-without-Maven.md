@@ -13,6 +13,19 @@ Create `Main.class` like this:
 
 Create two more packages `root.controller` and `root.view`. Then create `Index.class` like this:
 ![](https://i.imgur.com/G3fC5Ge.png)
+Add this:
+```java
+package root.controller;
+
+import com.pring.lucy.server.HttpController;
+
+public class Index extends HttpController {
+  @Override
+  public void index() throws Exception {
+    echo("Hello World");
+  }
+}
+```
 
 Create `index.html` in `root.view` like this:
 ![](https://i.imgur.com/oUoh81C.png)
