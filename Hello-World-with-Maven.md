@@ -1,59 +1,18 @@
 ### Hello World Tutorial -- with Maven
 File -> New Project -> Maven Project
-![File -> New Project -> Maven Project](https://i.imgur.com/c2GMLZm.png)
+![File -> New Project -> Maven Project](https://i.imgur.com/tk2ovzO.png)
 
-Edit `pom.xml` and add:
-![](https://i.imgur.com/Ayq9Xvu.png)
-```
-  <dependencies>
-	  <dependency>
-		  <groupId>com.pr-ing</groupId>
-		  <artifactId>lucy</artifactId>
-		  <version>1.0</version>
-		</dependency>
-  </dependencies>
-```
+Just click next:
+![](https://i.imgur.com/O3HHEHU.png)
 
-Create an entry point for the app:
-![](https://i.imgur.com/CKbP6Ez.png)
-```java
-package entry;
+Search for lucy in filter:
+![](https://i.imgur.com/iQBsUTV.png)
 
-import com.pring.lucy.server.Server;
+Enter `com.pr-ing` in "Group Id" field and enter desired project name in "Artifact Id":
+![](https://i.imgur.com/77dStC6.png)
 
-public class Main extends Server {
-  public static void main(String[] args) throws Exception {
-    new Main()
-    // .database("jdbc:mysql://HOST:3306/DB", "U", "P")
-    // .sessionAge(60)
-    // .gzip()
-    // .production()
-    // .withoutCookies()
-    // .staticLocation("/var/www")
-    .port(8080)
-    .serve();
-  }
-}
-```
+Run Main.java as Java Application:
+![Mrekullia](https://i.imgur.com/1IYBr0d.png)
 
-Create the handler and view:
-![](http://i.imgur.com/XixVD5j.png)
-```java
-package root.controller;
-
-import com.pring.lucy.server.HttpController;
-
-public class Index extends HttpController {
-  @Override
-  public void index() throws Exception {
-    echo("Hello World");
-  }
-}
-```
-![](http://i.imgur.com/khuRKI7.png)
-```html
-Hello World
-```
-
-Run Main.java as Java Application, and:
-![Mrekullia](http://i.imgur.com/IhjAN5n.png)
+Sky is the limit!!!
+![Mrekullia](http://i.imgur.com/SSPU5R0.png)
