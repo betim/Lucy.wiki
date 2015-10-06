@@ -8,7 +8,7 @@ Just click next:
 Search for lucy in filter:
 ![](https://i.imgur.com/iQBsUTV.png)
 
-Enter `com.pr-ing` in "Group Id" field and enter desired project name in "Artifact Id":
+Enter `com.pr-ing` in "Group Id" field and enter desired project name in "Artifact Id" (`myapp` in this case):
 ![](https://i.imgur.com/77dStC6.png)
 
 Run Main.java as Java Application:
