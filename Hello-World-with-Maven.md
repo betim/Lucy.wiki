@@ -8,6 +8,8 @@ Just click next:
 Search for lucy in filter:
 ![](https://i.imgur.com/iQBsUTV.png)
 
+*If you cannot find `lucy-archetype` you might need to add the maven remote catalog by clicking `Configure -> Add Remote Catalog` put this `http://repo.maven.apache.org/maven2/archetype-catalog.xml` in `Catalog File` field and `Maven Remote` in Description. Click `OK` and you should find `lucy-archetype` in the list below.*
+
 Enter `com.pr-ing` in "Group Id" field and enter desired project name in "Artifact Id" (`myapp` in this case):
 ![](https://i.imgur.com/77dStC6.png)
 
