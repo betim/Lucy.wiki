@@ -1,11 +1,7 @@
 ### Setup a project with a previous wiki article
-After setting everything up go to Main class and add:
-```
-  .webSocket("/:index/ws")
-```
 
-In `root.controller.Index` add a `ws` method like this:
-```
+In `root.controller.Index` add a say `ws` method like this:
+```java
   @WebSocket
   public String ws(String frame) {
     return frame.toUpperCase();
@@ -13,3 +9,8 @@ In `root.controller.Index` add a `ws` method like this:
 ```
 
 As you can see: `@WebSocket` will mark this method as WebSocket handler. Also a different thing here is that it has to return.
+
+You'll see `WebSocket` mapping when you start the server as this:
+```
+   * Websocket: /:index/ws mapped on: root.controller.index.ws
+```
