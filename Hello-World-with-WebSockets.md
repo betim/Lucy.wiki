@@ -14,3 +14,14 @@ You'll see `WebSocket` mapping when you start the server as this:
 ```
    * Websocket: /:index/ws mapped on: root.controller.index.ws
 ```
+
+By calling `broadcast(string)` you can broadcast a message to all open channels:
+```java
+  @View("")
+  public void sendWS(String text) {
+    echo(text);
+    broadcast(text);
+  }
+```
+`GET /:index/sendWS/asd`:
+Will broadcast "asd" to all active channels.
