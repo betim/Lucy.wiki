@@ -1,4 +1,4 @@
-A small benchmark on a local machine where it servers both as server and client.
+A small benchmark on a local machine where it serves both as server and client.
 
 ### Machine:
 ```
