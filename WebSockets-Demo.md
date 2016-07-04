@@ -1,5 +1,5 @@
-Here is how it functions:
-![](http://i.imgur.com/iW9Zxmt.gifv)
+Here is how it works:
+[![-](https://img.youtube.com/vi/2rqAoEja_xo/0.jpg)](https://www.youtube.com/watch?v=2rqAoEja_xo)
 
 Here is the code:
 ```java
