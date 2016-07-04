@@ -78,3 +78,5 @@ Running 5s test @ http://0.0.0.0:8080/
 Requests/sec: 226321.41
 Transfer/sec:     21.37MB
 ```
+
+All test were a plain "Hello World" tests.
